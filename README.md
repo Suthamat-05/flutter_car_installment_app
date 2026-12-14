@@ -1,17 +1,31 @@
-# flutter_car_installment_app
+# โปรเจ็กต์ flutter_car_installment_app 🚘💸💸🚘
+# คำนวณค่างวดรถยนต์
 
-A new Flutter project.
+แอปพลิเคชันคำนวณ **ค่างวดรถยนต์รายเดือน**
 
-## Getting Started
+พัฒนาโดยใช้ Flutter / Dart
 
-This project is a starting point for a Flutter application.
+## Features
+- 📱 หน้า SplashScreenUi
+- 🚘 หน้า คำนวณงวดรถ เลือกระยะเวลาผ่อนได้
+- ⚠️ ตรวจสอบการกรอกข้อมูล พร้อมแจ้งเตือนเฉพาะช่องที่ขาด
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+<kbd>
+<img width="300" alt="Screenshot 2026-12-14 193852" src="https://github.com/user-attachments/assets/e494bb05-3727-42f6-bed9-e2ea0232c1c9" />
+</kbd>
+&nbsp; &nbsp; &nbsp; &nbsp;
+<kbd>
+<img width="300" alt="Screenshot 2026-12-14 194002" src="https://github.com/user-attachments/assets/dcb1978b-9a38-411b-9a67-6648f657c80b" />
+</kbd>
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<br><br>
+
+<kbd>
+<img width="300" alt="Screenshot 2026-12-14 194214" src="https://github.com/user-attachments/assets/e2ec491e-71ae-4808-bee1-e6d3102cc74b" />
+</kbd>
+&nbsp; &nbsp; &nbsp; &nbsp;
+<kbd>
+<img width="300" alt="Screenshot 2026-12-14 194239" src="https://github.com/user-attachments/assets/14ea803e-6aed-4ae9-a8d4-3506aff317ae" />
+</kbd>
